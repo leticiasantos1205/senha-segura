@@ -1,1 +1,1 @@
-# senha-segura
+# Gerador-de-senha
